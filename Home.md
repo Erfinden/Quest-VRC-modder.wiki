@@ -18,3 +18,6 @@
 1. Just open the Project in VS Studio 2022 and run it
 2. You will need to add the ADB files or it will not work 
 
+## Want to get your mod added
+Just hit me up on Discord and i'll add it 
+
