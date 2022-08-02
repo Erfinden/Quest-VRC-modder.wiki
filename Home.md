@@ -13,3 +13,8 @@
 10. `WARING YOU WILL ONLY SEE A BLACK SCREEN FOR THE NEXT 20MINUTES THAT HOW ITS MENT TO BE DONT CLOSE IT OR DO ANYTHING. `
 11. `After VRChat is done with the first start go back to your PC and Run Script number 2. `
 12. `And your done, everything is now ready to go. `
+
+## How to compile
+1. Just open the Project in VS Studio 2022 and run it
+2. You will need to add the ADB files or it will not work 
+
